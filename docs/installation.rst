@@ -30,15 +30,15 @@ Via Local Build
 
 1. Clone the repository:
 
-    .. code-block:: sh 
+.. code-block:: sh 
 
-        git clone https://github.com/kaylaneal/QPDSA.git
+    git clone https://github.com/kaylaneal/QPDSA.git
 
 2. Build the Docker image:
 
-    .. code-block:: sh 
+.. code-block:: sh 
 
-        docker build -t qpdsa .
+    docker build -t qpdsa .
 
 3. Upload to the DSA:
     - To upload to the DSA, use the same steps as above, with the image:tag name as *qpdsa:latest*
