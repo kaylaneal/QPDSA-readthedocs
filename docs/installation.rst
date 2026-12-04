@@ -4,12 +4,12 @@ Installation
 QPDSA can be directly uploaded to a DSA instance for use out of the box or downloaded from source for development and customization.
 
 .. note::
-    Official instructions for uploading Docker plugins to the DSA can be found `here <https://github.com/DigitalSlideArchive/digital_slide_archive?tab=readme-ov-file#adding-docker-tasks>_`
+    Official instructions for uploading Docker plugins to the DSA can be found `here`_
 
 Via Docker Image
 -----------------
 
-The official QPDSA Docker image can be found on `DockerHub <https://hub.docker.com/r/kaylaneal/qupath-dsa>`_.
+The official QPDSA Docker image can be found on `DockerHub`_ .
 
 For out of the box deployment, there is no need to pull the image directly to your local machine; the DsA will pull directly from DockerHub if there is not a local build of the image being uploaded.
 
@@ -48,3 +48,7 @@ Via Local Build
     - To upload to the DSA, use the same steps as above, with the image:tag name as *qpdsa:latest*
     
     - This will pull the local build of the Docker image instead of the Docker Hub version
+
+
+.. _here: https://github.com/DigitalSlideArchive/digital_slide_archive?tab=readme-ov-file#adding-docker-tasks
+.. _DockerHub: https://hub.docker.com/r/kaylaneal/qupath-dsa
