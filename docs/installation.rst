@@ -30,12 +30,14 @@ Via Local Build
 
 1. Clone the repository:
 
-    .. codeblock:: sh 
+    .. code-block:: sh 
+
         git clone https://github.com/kaylaneal/QPDSA.git
 
 2. Build the Docker image:
 
-    .. codeblock:: sh 
+    .. code-block:: sh 
+
         docker build -t qpdsa .
 
 3. Upload to the DSA:
