@@ -15,10 +15,13 @@ For out of the box deployment, there is no need to pull the image directly to yo
 
 To upload the plugin onto the DSA:
 - Starting at the DSA Homepage  
+
     - Select Collections Tab on left-hand side 
     - Select Tasks Folder 
     - Select SubFolder "Slicer CLI Web Tasks" 
+
         - To add a module, click on the white upload buttom with "CLI" 
+        
             - Third button from the left on the right-hand side of the site
             - In the pop-up, enter the Docker image name (image:tag -- e.g., kaylaneal/qpdsa:latest) of the CLI Module
             - Click "Import Image"
