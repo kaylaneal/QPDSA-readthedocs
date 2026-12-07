@@ -18,7 +18,7 @@ QPDSA Usage
     - The "QuPath Project Zip File" is the only parameter required to be filled for the plugin to run
     - If the analysis fails at any point, a log can be found under the "My Jobs" page, found by clicking on the user dropdown in the top right corner
 
-        .. image:: etc/jobs.png
+        .. image:: /etc/jobs.png
 
         - There will be a table of all the jobs run by the user. Clicking on the entry related to the failed analysis will display that log.
 
@@ -107,7 +107,7 @@ Troubleshoooting
 
             - This will stop the job from running, the status will be 'ERROR'
 
-    .. image:: etc/canceljob.png
+.. image:: etc/canceljob.png
 
 **Creating QuPath Groovy Scripts**
     Scripts can be created through the QuPath UI. 
@@ -117,7 +117,7 @@ Troubleshoooting
         
             - Save the script to edit in a script editor. 
 
-            .. image:: etc/save_qp_script.png
+.. image:: etc/save_qp_script.png
 
     .. note::
         QPDSA also allows for custom scripts! (Not just Groovy or scripts built in the QuPath UI)
@@ -128,11 +128,9 @@ Troubleshoooting
     Models are saved in the QuPath project directory after initialization in the classifiers subfolder.
         
         - Saved models are called by *filename* in QuPath scripts.
+        - Non-QuPath model files should be saved in a models folder within the project directory. 
 
-            .. image:: etc/createmodel.png
-
-    - Non-QuPath model files should be saved in a models folder within the project directory. 
-
+.. image:: etc/createmodel.png
 
 **Finding QPDSA in HistomicsUI**
     In the top right corner of the HistomicsUI landing page, select the "Analyses" tab.
@@ -149,6 +147,6 @@ Troubleshoooting
 
         - Select "QuPath".
 
-        .. image:: etc/find_qpdsa.png
+.. image:: etc/find_qpdsa.png
 
 
