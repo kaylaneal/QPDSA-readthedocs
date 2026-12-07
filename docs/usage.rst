@@ -119,10 +119,10 @@ Troubleshoooting
 
 .. image:: etc/save_qp_script.png
 
-    .. note::
-        QPDSA also allows for custom scripts! (Not just Groovy or scripts built in the QuPath UI)
+.. note::
+    QPDSA also allows for custom scripts! (Not just Groovy or scripts built in the QuPath UI)
 
-            - Add custom scripts to the project scripts directory *before* zipping the file.
+        - Add custom scripts to the project scripts directory *before* zipping the file.
 
 **Creating QuPath Models**
     Models are saved in the QuPath project directory after initialization in the classifiers subfolder.
