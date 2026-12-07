@@ -18,11 +18,11 @@ QPDSA Usage
     - The "QuPath Project Zip File" is the only parameter required to be filled for the plugin to run
     - If the analysis fails at any point, a log can be found under the "My Jobs" page, found by clicking on the user dropdown in the top right corner
 
-    .. image:: etc/jobs.png
+        .. image:: etc/jobs.png
 
         - There will be a table of all the jobs run by the user. Clicking on the entry related to the failed analysis will display that log.
 
-        .. image:: etc/errorlog.png
+            .. image:: etc/errorlog.png
 
 
 Set Up
@@ -117,7 +117,7 @@ Troubleshoooting
         
             - Save the script to edit in a script editor. 
 
-        .. image::etc/save_qp_script.png
+            .. image:: etc/save_qp_script.png
 
     .. note::
         QPDSA also allows for custom scripts! (Not just Groovy or scripts built in the QuPath UI)
@@ -129,7 +129,7 @@ Troubleshoooting
         
         - Saved models are called by *filename* in QuPath scripts.
 
-        .. image::etc/createmodel.png
+            .. image:: etc/createmodel.png
 
     - Non-QuPath model files should be saved in a models folder within the project directory. 
 
@@ -149,6 +149,6 @@ Troubleshoooting
 
         - Select "QuPath".
 
-    .. image::etc/find_qpdsa.png
+        .. image:: etc/find_qpdsa.png
 
 
