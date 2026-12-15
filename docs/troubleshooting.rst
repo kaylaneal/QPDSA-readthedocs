@@ -16,7 +16,7 @@ Troubleshoooting & FAQs
 
         - This will stop the job from running, the status will be 'ERROR'
 
-    .. image:: etc/canceljob.png
+    .. image:: etc/canceljob.jpg
 
 .. dropdown:: Creating QuPath Groovy Scripts
 
