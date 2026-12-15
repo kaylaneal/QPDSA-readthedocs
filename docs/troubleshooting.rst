@@ -8,6 +8,7 @@ Troubleshoooting & FAQs
 
             - There should be a list of the jobs this user has run, the top one is the most recent.
             - If this gives a Bad Gateway error, use the main DSA page. There is an identical user dropdown in the top right corner.
+            
         - Select the job
         - If the job is running, there will be a 'cancel' button in the 'Status' header. 
 
