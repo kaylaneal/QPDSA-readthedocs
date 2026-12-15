@@ -13,7 +13,7 @@ Troubleshoooting & FAQs
 
             - This will stop the job from running, the status will be 'ERROR'
 
-        .. image:: etc/canceljob.png
+        .. .. image:: etc/canceljob.png
 
 .. dropdown:: **Creating QuPath Groovy Scripts**
     Scripts can be created through the QuPath UI. 
@@ -28,7 +28,7 @@ Troubleshoooting & FAQs
 
                 - Add custom scripts to the project scripts directory *before* zipping the file.
         
-        .. image:: etc/save_qp_script.png
+        .. .. image:: etc/save_qp_script.png
 
 .. dropdown:: **Creating QuPath Models**
     Models are saved in the QuPath project directory after initialization in the classifiers subfolder.
@@ -36,7 +36,7 @@ Troubleshoooting & FAQs
         - Saved models are called by *filename* in QuPath scripts.
         - Non-QuPath model files should be saved in a models folder within the project directory. 
 
-        .. image:: etc/createmodel.png
+        .. .. image:: etc/createmodel.png
 
 .. dropdown:: **Finding QPDSA in HistomicsUI**
     In the top right corner of the HistomicsUI landing page, select the "Analyses" tab.
@@ -53,5 +53,5 @@ Troubleshoooting & FAQs
 
         - Select "QuPath".
 
-        .. image:: etc/find_qpdsa.png
+        .. .. image:: etc/find_qpdsa.png
 

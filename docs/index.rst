@@ -7,4 +7,4 @@ Contents
     Home <self>
     installation
     usage
-    troubleshoooting
+    troubleshooting
