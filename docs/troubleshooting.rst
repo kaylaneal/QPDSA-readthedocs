@@ -1,9 +1,10 @@
 Troubleshoooting & FAQs
 ============================
 
-:::{dropdown} Canceling a Job on DSA
+.. dropdown:: Canceling a Job on DSA
 
     To stop a script, the job has to be canceled in the DSA's job menu.
+
         - In the top right corner of the HistomicsUI page, select the user dropdown menu
         - Select "My jobs"
 
@@ -20,6 +21,7 @@ Troubleshoooting & FAQs
 .. dropdown:: Creating QuPath Groovy Scripts
 
     Scripts can be created through the QuPath UI. 
+
         - QuPath keeps a record of the commands run when an image is opened. 
         - After the analysis is completed, the 'Workflow' tab will contain a list of every command ran. 
         - Generate the script with the 'Create Script' button on the bottom right of the panel. 
@@ -46,17 +48,9 @@ Troubleshoooting & FAQs
 
     In the top right corner of the HistomicsUI landing page, select the "Analyses" tab.
 
-    - This is where all uploaded (and the default HistomicsTK) plugins are avaliable. 
-
-        - Select "qpdsa".
-
-    - Each plugin can have multiple versions uploaded to the DSA, based on the image tag.
-
-        - Select "latest".
-
-    - There can be multiple modules for each plugin, as defined in `slicer_cli_list.json`.
-
-        - Select "QuPath".
+        - This is where all uploaded (and the default HistomicsTK) plugins are avaliable. Each plugin can have multiple versions uploaded to the DSA, based on the image tag. There can be multiple modules for each plugin, as defined in `slicer_cli_list.json`.
+        
+            - Select "qpdsa" → "latest" → "QuPath"
 
         .. .. image:: etc/find_qpdsa.png
 
