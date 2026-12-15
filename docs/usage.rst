@@ -11,7 +11,7 @@ Usage
 
 2. Open image in HistomicsUI
 
-3. Under the 'Analyses' tab in the HistomicsUI window, select 'qpdsa' |rarrow| 'latest' |rarrow| 'QuPath'
+3. Under the 'Analyses' tab in the HistomicsUI window, select 'qpdsa' → 'latest' → 'QuPath'
 
 4. Fill out requisite parameters
 
