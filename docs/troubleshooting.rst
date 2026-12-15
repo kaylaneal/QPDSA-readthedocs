@@ -1,8 +1,8 @@
 Troubleshoooting & FAQs
 ============================
 
-.. dropdown:: **Canceling a Job on DSA**
-    
+:::{dropdown} Canceling a Job on DSA
+
     To stop a script, the job has to be canceled in the DSA's job menu.
         - In the top right corner of the HistomicsUI page, select the user dropdown menu
         - Select "My jobs"
@@ -17,7 +17,7 @@ Troubleshoooting & FAQs
 
         .. .. image:: etc/canceljob.png
 
-.. dropdown:: **Creating QuPath Groovy Scripts**
+.. dropdown:: Creating QuPath Groovy Scripts
 
     Scripts can be created through the QuPath UI. 
         - QuPath keeps a record of the commands run when an image is opened. 
@@ -33,7 +33,7 @@ Troubleshoooting & FAQs
         
         .. .. image:: etc/save_qp_script.png
 
-.. dropdown:: **Creating QuPath Models**
+.. dropdown:: Creating QuPath Models
 
     Models are saved in the QuPath project directory after initialization in the classifiers subfolder.
             
@@ -42,7 +42,7 @@ Troubleshoooting & FAQs
 
         .. .. image:: etc/createmodel.png
 
-.. dropdown:: **Finding QPDSA in HistomicsUI**
+.. dropdown:: Finding QPDSA in HistomicsUI
 
     In the top right corner of the HistomicsUI landing page, select the "Analyses" tab.
 
